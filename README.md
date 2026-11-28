@@ -16,6 +16,7 @@
 [![Apache License 2.0](https://img.shields.io/github/license/today-tech/maven-central-publishing-gradle-plugin?color=blue)](./LICENSE)
 [![Release](https://github.com/today-tech/maven-central-publishing-gradle-plugin/actions/workflows/release.yaml/badge.svg)](https://github.com/today-tech/maven-central-publishing-gradle-plugin/actions/workflows/release.yaml)
 [![CI](https://github.com/today-tech/maven-central-publishing-gradle-plugin/actions/workflows/ci.yaml/badge.svg)](https://github.com/today-tech/maven-central-publishing-gradle-plugin/actions/workflows/ci.yaml)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Ftoday-tech%2Fmaven-central-publishing-gradle-plugin.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Ftoday-tech%2Fmaven-central-publishing-gradle-plugin?ref=badge_shield)
 
 ## 快速开始
 
@@ -335,3 +336,7 @@ publish
 ## 开源协议
 
 本项目使用 [Apache License 2.0](LICENSE) 开源。
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Ftoday-tech%2Fmaven-central-publishing-gradle-plugin.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Ftoday-tech%2Fmaven-central-publishing-gradle-plugin?ref=badge_large)
