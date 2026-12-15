@@ -55,7 +55,7 @@ gradlePlugin {
       id = "cn.infra-tech.maven-central-publishing"
       tags = ['maven-central', 'maven-central-portal', 'publishing', 'snapshots']
       displayName = "Maven Central Publishing Plugin"
-      description = "Maven Central Publishing Plugin"
+      description = "Publish Gradle builds to Maven Central, with multi-project release bundles and direct SNAPSHOT publishing."
       implementationClass = "infra.publishing.MavenCentralPublishingPlugin"
     }
   }
@@ -68,8 +68,8 @@ publishing.publications.withType(MavenPublication).configureEach {
     description = project.description
     url = 'https://github.com/today-tech/maven-central-publishing-gradle-plugin'
     organization {
-      name = 'TODAY Tech'
-      url = 'https://today-tech.cn/'
+      name = 'INFRA Tech'
+      url = 'https://infra-tech.cn'
     }
     licenses {
       license {
