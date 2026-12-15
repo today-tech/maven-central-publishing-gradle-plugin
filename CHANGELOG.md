@@ -5,17 +5,28 @@
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+当前发布使用插件 ID `cn.infra-tech.maven-central-publishing`；标为「旧版」的条目属于原插件 ID `cn.taketoday.maven-central-publishing`。
+
 ## [Unreleased]
 
-当前试用版本为 `0.0.1-SNAPSHOT`。试用时，请在 `settings.gradle` 的 `pluginManagement.repositories` 中添加 [Maven Central Snapshots](https://central.sonatype.com/repository/maven-snapshots/)。
+## [0.0.2] - 2026-12-15
 
 ### 变更
 
-- **不兼容**：Gradle 插件 ID 从 `cn.taketoday.maven-central-publishing` 改为 `cn.infra-tech.maven-central-publishing`。从 `1.0` 或 `1.0.1` 迁移时，请同时更新 `plugins` 块中的 ID 和版本；继续使用这两个版本时保留原 ID。
-- **不兼容**：插件实现工件的 Maven `groupId` 从 `cn.taketoday` 改为 `cn.infra-tech`。如果直接依赖实现工件，请更新 Maven 坐标。
+- 更新插件描述，并将 Maven POM 中的组织信息更新为 Infra Tech。
+- 将 Gradle Plugin Portal 的项目链接改为 [Infra Tech 官网的插件使用指南](https://infra-tech.cn/tools/maven-central-publishing/)。
+
+## [0.0.1] - 2026-11-28
+
+Infra Tech 命名空间下的首个正式版本，已发布到 [Maven Central](https://central.sonatype.com/artifact/cn.infra-tech/maven-central-publishing-gradle-plugin/0.0.1)。
+
+### 变更
+
+- **不兼容**：Gradle 插件 ID 从 `cn.taketoday.maven-central-publishing` 改为 `cn.infra-tech.maven-central-publishing`。从 `1.0` 或 `1.0.1` 迁移时，在 `plugins` 块中使用新 ID 和版本 `0.0.1`，并在 `settings.gradle` 的 `pluginManagement.repositories` 中添加 `mavenCentral()`。继续使用旧版时保留原 ID。
+- **不兼容**：插件实现工件的 Maven 坐标从 `cn.taketoday:maven-central-publishing-gradle-plugin` 改为 `cn.infra-tech:maven-central-publishing-gradle-plugin`。直接依赖实现工件的项目需要更新坐标。
 - **不兼容**：Java 包名从 `cn.taketoday.publishing` 改为 `infra.publishing`。如果构建脚本直接引用 `BundleFormat`、`PublishingType` 等插件类型，请更新导入或全限定类名。
 
-## [1.0.1] - 2026-10-18
+## [旧版 1.0.1] - 2026-10-18
 
 ### 新增
 
@@ -41,7 +52,7 @@
 - 补充发布插件公共常量的 Javadoc。
 - 更新快照发布、保留仓库名称和配置缓存相关文档。
 
-## [1.0] - 2026-10-18
+## [旧版 1.0] - 2026-10-18
 
 ### 新增
 
@@ -52,5 +63,8 @@
 - 提供 `mavenCentral {}` DSL，用于配置 bundle、凭据、发布类型、超时和重试策略。
 - 支持 Gradle 配置缓存下的 bundle 创建与上传依赖图。
 
-[1.0.1]: https://github.com/today-tech/maven-central-publishing-gradle-plugin/compare/v1.0...v1.0.1
-[1.0]: https://github.com/today-tech/maven-central-publishing-gradle-plugin/releases/tag/v1.0
+[Unreleased]: https://github.com/today-tech/maven-central-publishing-gradle-plugin/compare/v0.0.2...main
+[0.0.2]: https://github.com/today-tech/maven-central-publishing-gradle-plugin/compare/v0.0.1...v0.0.2
+[0.0.1]: https://github.com/today-tech/maven-central-publishing-gradle-plugin/tree/v0.0.1
+[旧版 1.0.1]: https://plugins.gradle.org/plugin/cn.taketoday.maven-central-publishing/1.0.1
+[旧版 1.0]: https://plugins.gradle.org/plugin/cn.taketoday.maven-central-publishing/1.0

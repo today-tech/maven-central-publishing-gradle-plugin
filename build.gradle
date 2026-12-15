@@ -48,7 +48,7 @@ tasks.named('test') {
 
 
 gradlePlugin {
-  website = "https://github.com/today-tech/maven-central-publishing-gradle-plugin"
+  website = "https://infra-tech.cn/tools/maven-central-publishing"
   vcsUrl = "https://github.com/today-tech/maven-central-publishing-gradle-plugin"
   plugins {
     create('mavenCentralPublishingPlugin') {
